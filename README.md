@@ -1,296 +1,208 @@
 # Hi, I'm Sony Kurniawan Suhadi 👋
 
-### Computer Engineering Student | Network Engineering | IoT | System Integration
+### Computer Engineering Student | Network Engineering | IoT | Software Development
 
-I'm a Computer Engineering student at **Universitas Gunadarma** interested in designing, developing, and integrating technology into practical systems.
-
-My interests focus on **network engineering, server infrastructure, IoT, embedded systems, computer vision, edge computing, backend development, and mobile applications**.
-
-I enjoy exploring how hardware, software, networks, and infrastructure can work together as one integrated system.
-
----
-
-## 🚀 About Me
-
-- 🎓 Computer Engineering Student at Universitas Gunadarma
-- 🌐 Interested in **Network Engineering & Infrastructure**
-- 🖥️ Exploring **Linux Server Administration & Virtualization**
-- 🔌 Developing **IoT & Embedded Systems**
-- 👁️ Exploring **Computer Vision & Edge AI**
-- 📱 Building mobile applications using **Flutter**
-- ⚙️ Exploring **Backend Development & REST API**
-- 🐳 Working with **Docker, Proxmox, and Cloud Infrastructure**
-- 🛠️ Interested in **System Design & Integration**
-
-| Profile | Information |
-|---|---|
-| Education | Universitas Gunadarma |
-| Major | Computer Engineering |
-| Focus | Network Engineering & IoT |
-| Location | Indonesia |
-| Interests | Infrastructure, AI & Edge Computing |
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Network%20Engineering-Exploring-7047EB?style=for-the-badge](https://img.shields.io/badge/Network%20Engineering-Exploring-7047EB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/IoT%20%26%20Embedded-Developing-0175C2?style=for-the-badge](https://img.shields.io/badge/IoT%20%26%20Embedded-Developing-0175C2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Software%20Development-Building-2ea44f?style=for-the-badge](https://img.shields.io/badge/Software%20Development-Building-2ea44f?style=for-the-badge)" />
+\</p>
 
 ---
 
-## 🧰 Technical Skills
+## 👨‍💻 About Me
 
-### System Administration & Infrastructure
+I'm a Computer Engineering student at **Universitas Gunadarma** with a strong interest in technology, particularly in network engineering, system infrastructure, IoT, and software development.
 
-- Linux Ubuntu
-- Docker
-- Server Administration
-- Proxmox
-- Cloud Infrastructure
+I enjoy exploring how different technologies can work together to build practical and integrated solutions. My interests range from configuring network infrastructure and managing Linux servers to developing mobile applications and implementing computer vision on embedded devices.
 
-### Networking
+Through personal projects and academic work, I continue learning about both hardware and software, with a focus on understanding how systems are designed, developed, deployed, and maintained.
 
-- Cisco
-- MikroTik
-- Network Configuration
-- Network Infrastructure
+Currently, I'm exploring:
 
-### Programming & Development
+- Network engineering, routing, switching, and infrastructure.
+- Linux server administration and virtualization.
+- Docker and container-based deployment.
+- IoT and embedded system development.
+- Computer vision and edge computing.
+- Backend services, databases, and mobile applications.
 
-- Python
-- PHP
-- Flutter
-- HTML5
-- CSS3
-- Arduino / C/C++
+## 🚀 Featured Projects
 
-### Database & Backend
-
-- MySQL
-- PostgreSQL
-- Firebase
-- Supabase
-- REST API
-
-### Version Control & Collaboration
-
-- Git
-- GitHub
-
-### Hardware & Embedded Systems
-
-- Raspberry Pi
-- Arduino
-- ESP32
-- Sensors & Actuators
-- GPIO Integration
-- Edge Computing
-
----
-
-## 📌 Featured Projects
-
-### 🐦 1. Bird Detection System
+### 1. Bird Detection System
 
 **Computer Vision & IoT-Based Bird Pest Detection**
 
-A system designed to detect and repel bird pests in rice fields using computer vision and embedded hardware.
+A system designed to detect and repel bird pests in rice fields using computer vision and embedded hardware. The project combines edge processing, hardware control, backend infrastructure, and mobile monitoring into one integrated system.
 
-**Key Features**
+**Highlights**
+
 - Bird detection using YOLOv8 and OpenCV.
-- Edge inference using Raspberry Pi.
+- Computer vision inference on Raspberry Pi.
 - Automated hardware control through GPIO.
-- Flask REST API integration.
-- PostgreSQL database management.
+- Flask REST API for communication between devices and server.
+- PostgreSQL for data management.
 - Docker-based server deployment.
-- Remote monitoring through a Flutter application.
+- Flutter application for system monitoring.
 
-**Tech Stack**
-
+**Tech Stack:**
 `Python` `YOLOv8` `OpenCV` `Raspberry Pi` `GPIO` `Flask` `PostgreSQL` `Docker` `Flutter`
 
-### 📱 2. PINCH — Location-Based Social Application
+### 2. PINCH — Location-Based Social Application
 
-A location-based social application designed to connect people through real-time location sharing, spontaneous moments, and contextual conversations.
+A social mobile application built around real-time location sharing and spontaneous social interactions. PINCH combines a social map, dual-camera moments, and contextual conversations to help people stay connected with their friends.
 
-**Key Features**
-- Real-time social location map.
-- Dual-camera moment sharing.
-- Friends and social interaction system.
-- Chat and messaging.
+**Highlights**
+
+- Real-time location sharing through an interactive map.
+- Dual-camera moments inspired by spontaneous social sharing.
+- Friend management and social connections.
+- Chat and contextual messaging.
 - User profiles and authentication.
-- Supabase backend integration.
+- Supabase integration for backend services.
 
-**Tech Stack**
-
+**Tech Stack:**
 `Flutter` `Dart` `Supabase` `PostgreSQL` `MapLibre` `Geolocator`
 
-### 🌤️ 3. Dayflow — Productivity Companion
+### 3. Dayflow — Productivity Companion
 
-A mobile companion application focused on providing a simple and modern digital experience for everyday activities.
+A mobile companion application developed with Flutter, focusing on a simple and modern digital experience.
 
-**Focus**
-- Mobile application development.
-- Clean and intuitive user interface.
-- User experience and navigation.
-- Flutter-based application development.
+The project explores mobile application development, interface design, navigation, and building a consistent user experience.
 
-**Tech Stack**
-
+**Tech Stack:**
 `Flutter` `Dart`
 
-### 🌐 4. Website Pemira HIMATEKKOM
+### 4. Website Pemira HIMATEKKOM
 
-A student election website developed to present candidate information and support digital election workflows within HIMATEKKOM.
+A web-based student election platform developed for HIMATEKKOM. The website provides candidate information and supports the digital election process.
 
-**Key Features**
+**Highlights**
+
 - Candidate information presentation.
 - Digital election workflow.
-- Responsive website interface.
+- Web-based interface.
+- Database integration.
 
-**Tech Stack**
-
+**Tech Stack:**
 `PHP` `MySQL` `JavaScript` `HTML5` `CSS3`
 
-### 🤖 5. Autonomous Robot Triathlon
+### 5. Autonomous Robot Triathlon
 
-An autonomous robotics project using Arduino and sensors to perform navigation and complete several robotics challenges.
+An autonomous robotics project developed using Arduino and various sensors to perform navigation and complete robotics challenges.
 
-**Key Features**
+**Highlights**
+
 - Autonomous robot development.
 - Sensor-based navigation.
-- Hardware and software integration.
 - Embedded programming.
+- Hardware and software integration.
 
-**Tech Stack**
-
+**Tech Stack:**
 `Arduino` `C/C++` `Sensors` `Embedded Systems` `Robotics`
 
-### 🖥️ 6. Infrastructure Lab
+### 6. Infrastructure Lab
 
-A personal infrastructure environment for experimenting with server administration, virtualization, networking, and containerization.
+A personal laboratory environment used to explore and practice network engineering, server administration, virtualization, and infrastructure management.
 
-**Focus**
-- Linux server administration.
+**Highlights**
+
+- Linux server configuration and administration.
 - Docker containerization.
 - Proxmox virtualization.
 - MikroTik network configuration.
 - Cisco networking.
-- Infrastructure deployment and management.
+- Infrastructure deployment and experimentation.
 
-**Tech Stack**
-
-`Ubuntu` `Linux` `Docker` `MikroTik` `Cisco` `Proxmox`
+**Tech Stack:**
+`Ubuntu` `Linux` `Docker` `Proxmox` `MikroTik` `Cisco`
 
 ---
 
-## 🎯 Current Focus
+## 🛠️ Tech Stack & Tools
 
-### Network & Infrastructure
-- Deepening network engineering knowledge.
-- Linux server administration.
-- Virtualization and Proxmox.
-- Docker and container management.
-- MikroTik and Cisco configuration.
-- Infrastructure monitoring.
+These are some of the technologies and tools I use or explore in my projects.
 
-### IoT & Edge AI
-- Developing IoT-based systems.
-- Computer vision implementation.
-- Edge inference and computing.
-- Hardware and software integration.
-- Server and mobile monitoring integration.
+**Networking & Infrastructure**
+
+
+
+
+
+\
+
+
+**Programming & Mobile Development**
+
+
+
+
+
+\
+
+
+**IoT & Embedded Systems**
+
+
+\
+
+
+**Database & Backend**
+
+
+
+\
+
+
+**Development Tools**
+
+
+\
+
+
+---
+
+## 🎯 Currently Exploring
+
+I'm continuously developing my knowledge and practical skills in several areas:
+
+| Area                   | Current Focus                                                 |
+| ---------------------- | ------------------------------------------------------------- |
+| Network Engineering    | Routing, switching, network configuration, and infrastructure |
+| System Administration  | Linux, server management, and virtualization                  |
+| Containerization       | Docker and application deployment                             |
+| IoT & Embedded Systems | Microcontrollers, sensors, and hardware integration           |
+| Edge Computing         | Computer vision and processing on edge devices                |
+| Software Development   | Flutter, backend services, and REST API                       |
+| Database Management    | PostgreSQL, MySQL, and data integration                       |
 
 ---
 
 ## 🎓 Education
 
 **Universitas Gunadarma**
-
-Computer Engineering (Teknik Komputer)  
-2023 — Present
-
----
-
-## 💼 Experience & Organizational Journey
-
-### Laboratory Assistant
-
-**Advanced Computer System Laboratory UG**
-
-*March 2026 — Present*
-
-- Guiding students through practical sessions in networking, Linux, Flutter, Firebase, MikroTik, IoT, Edge Computing, and Cloud Infrastructure.
-- Assisting with laboratory configuration and troubleshooting.
-
-### Head Human Resources Department
-
-**HIMATEKKOM UG**
-
-*September 2025 — September 2026*
-
-- Managing and developing PSDM programs.
-- Supporting student potential, interests, talents, and competencies.
-- Organizing development activities and mentoring.
-
-### Staff Social Media Designer
-
-**HIMATEKKOM UG**
-
-*October 2023 — August 2025*
-
-- Creating visual content and event publications.
-- Designing social media materials.
-- Maintaining organizational visual identity and communication quality.
-
----
-
-## 🧠 Areas of Interest
-
-```text
-       Network Engineering
-               |
-               v
-      Server Infrastructure
-               |
-               v
-       IoT & Embedded Systems
-               |
-               v
-   Edge Computing & Computer Vision
-               |
-               v
-       Backend & REST API
-               |
-               v
-    Mobile Application Development
-               |
-               v
-       System Integration
-```
+Computer Engineering (Teknik Komputer)
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-<p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+I'm always interested in learning new technologies, exploring interesting projects, and connecting with people who share similar interests in technology and development.
+
+\<p align="left">   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-<p align="center">
-  <i>"Building systems, connecting technologies, and turning ideas into reality."</i>
-</p>
+\<p align="center">
+&#x20; \<i>"Exploring technology, building solutions, and connecting systems."\</i>
+\</p>
 
-<p align="center">
-  <sub>© Sony Kurniawan Suhadi</sub>
-</p>
+\<p align="center">
+&#x20; \<sub>© Sony Kurniawan Suhadi\</sub>
+\</p>
