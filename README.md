@@ -12,20 +12,17 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Engineering student at **Universitas Gunadarma** with a strong interest in network engineering, system infrastructure, IoT, and software development.
+I'm a Computer Engineering student at **Universitas Gunadarma** with an interest in network engineering, system infrastructure, IoT, and software development.
 
-I enjoy exploring how different technologies work together to build practical and integrated solutions. My interests range from configuring network infrastructure and managing Linux servers to developing mobile applications and implementing computer vision on embedded devices.
+I enjoy exploring how hardware, software, and networking work together to build practical solutions. My projects involve server infrastructure, embedded systems, computer vision, and mobile application development.
 
-Through personal projects and academic work, I continue learning about both hardware and software, with a focus on understanding how systems are designed, developed, deployed, and maintained.
-
-Currently, I'm exploring:
-
-- Network engineering, routing, switching, and infrastructure.
+Currently exploring:
+- Network engineering and infrastructure.
 - Linux server administration and virtualization.
-- Docker and container-based deployment.
-- IoT and embedded system development.
+- Docker and containerization.
+- IoT and embedded systems.
 - Computer vision and edge computing.
-- Backend services, databases, and mobile applications.
+- Backend and mobile application development.
 
 ## 🚀 Featured Projects
 
@@ -33,84 +30,76 @@ Currently, I'm exploring:
 
 **Computer Vision & IoT-Based Bird Pest Detection**
 
-A system designed to detect and repel bird pests in rice fields using computer vision and embedded hardware. The project combines edge processing, hardware control, backend infrastructure, and mobile monitoring into one integrated system.
+A system designed to detect and repel bird pests in rice fields using computer vision and embedded hardware.
 
 **Highlights**
-- Bird detection using YOLOv8 and OpenCV.
-- Computer vision inference on Raspberry Pi.
-- Automated hardware control through GPIO.
-- Flask REST API for communication between devices and server.
-- PostgreSQL for data management.
-- Docker-based server deployment.
-- Flutter application for system monitoring.
+- YOLOv8-based bird detection.
+- Raspberry Pi and GPIO integration.
+- Flask REST API and PostgreSQL.
+- Flutter monitoring application.
 
-**Tech Stack:** `Python` `YOLOv8` `OpenCV` `Raspberry Pi` `GPIO` `Flask` `PostgreSQL` `Docker` `Flutter`
+**Tech Stack:** `Python` `YOLOv8` `OpenCV` `Raspberry Pi` `Flask` `PostgreSQL` `Docker` `Flutter`
 
 ### 2. PINCH — Location-Based Social Application
 
-A social mobile application built around real-time location sharing and spontaneous social interactions. PINCH combines a social map, dual-camera moments, and contextual conversations to help people stay connected with their friends.
+A social mobile application combining real-time location sharing, spontaneous moments, and contextual conversations.
 
 **Highlights**
-- Real-time location sharing through an interactive map.
-- Dual-camera moments inspired by spontaneous social sharing.
-- Friend management and social connections.
-- Chat and contextual messaging.
+- Real-time social map.
+- Dual-camera moments.
+- Friends and chat.
 - User profiles and authentication.
-- Supabase integration for backend services.
 
 **Tech Stack:** `Flutter` `Dart` `Supabase` `PostgreSQL` `MapLibre` `Geolocator`
 
 ### 3. Dayflow — Productivity Companion
 
-A mobile companion application developed with Flutter, focusing on a simple and modern digital experience.
+A mobile companion application focused on a simple and modern digital experience.
 
-The project explores mobile application development, interface design, navigation, and building a consistent user experience.
+**Highlights**
+- Flutter-based mobile application.
+- Clean interface and navigation.
+- User experience development.
 
 **Tech Stack:** `Flutter` `Dart`
 
 ### 4. Website Pemira HIMATEKKOM
 
-A web-based student election platform developed for HIMATEKKOM. The website provides candidate information and supports the digital election process.
+A web-based student election platform for presenting candidate information and supporting digital elections.
 
 **Highlights**
-- Candidate information presentation.
+- Candidate information.
 - Digital election workflow.
-- Web-based interface.
 - Database integration.
 
 **Tech Stack:** `PHP` `MySQL` `JavaScript` `HTML5` `CSS3`
 
 ### 5. Autonomous Robot Triathlon
 
-An autonomous robotics project developed using Arduino and various sensors to perform navigation and complete robotics challenges.
+An Arduino-based autonomous robot project using sensors for navigation and robotics challenges.
 
 **Highlights**
-- Autonomous robot development.
-- Sensor-based navigation.
+- Autonomous navigation.
+- Sensor integration.
 - Embedded programming.
-- Hardware and software integration.
 
-**Tech Stack:** `Arduino` `C/C++` `Sensors` `Embedded Systems` `Robotics`
+**Tech Stack:** `Arduino` `C/C++` `Sensors` `Robotics`
 
 ### 6. Infrastructure Lab
 
-A personal laboratory environment used to explore and practice network engineering, server administration, virtualization, and infrastructure management.
+A personal lab environment for exploring network engineering, server administration, and virtualization.
 
 **Highlights**
-- Linux server configuration and administration.
+- Linux server administration.
 - Docker containerization.
 - Proxmox virtualization.
-- MikroTik network configuration.
-- Cisco networking.
-- Infrastructure deployment and experimentation.
+- MikroTik and Cisco networking.
 
 **Tech Stack:** `Ubuntu` `Linux` `Docker` `Proxmox` `MikroTik` `Cisco`
 
 ---
 
 ## 🛠️ Tech Stack & Tools
-
-These are some of the technologies and tools I use or explore in my projects.
 
 **Networking & Infrastructure**
 
@@ -153,17 +142,15 @@ These are some of the technologies and tools I use or explore in my projects.
 
 ## 🎯 Currently Exploring
 
-I'm continuously developing my knowledge and practical skills in several areas:
-
-| Area | Current Focus |
+| Area | Focus |
 |---|---|
-| Network Engineering | Routing, switching, network configuration, and infrastructure |
-| System Administration | Linux, server management, and virtualization |
-| Containerization | Docker and application deployment |
-| IoT & Embedded Systems | Microcontrollers, sensors, and hardware integration |
-| Edge Computing | Computer vision and processing on edge devices |
-| Software Development | Flutter, backend services, and REST API |
-| Database Management | PostgreSQL, MySQL, and data integration |
+| Network Engineering | Routing, switching, and infrastructure |
+| System Administration | Linux, servers, and virtualization |
+| Containerization | Docker and deployment |
+| IoT & Embedded Systems | Microcontrollers and sensors |
+| Edge Computing | Computer vision and edge devices |
+| Software Development | Flutter and REST API |
+| Database Management | PostgreSQL and MySQL |
 
 ---
 
@@ -177,21 +164,21 @@ Computer Engineering (Teknik Komputer)
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonysuhadi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonysuhadi&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in learning new technologies, exploring interesting projects, and connecting with people who share similar interests in technology and development.
+I'm always interested in learning new technologies, exploring interesting projects, and connecting with people who share similar interests.
 
 <p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/sonysuhadi">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/sony-kurniawan-suhadi-86b1902a2/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
